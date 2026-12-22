@@ -111,14 +111,10 @@ static WhichKey wk_nvim[] = {
 static WhichKey wk_games_linux[] = {
     WK_LEAF('t', "terraria", "/sdc/ROMs/linux/Terraria/terraria.sh"),
     WK_LEAF('s', "slay the princess",
-            "st -e /sdc/ROMs/linux/Slay The Princess/slay_the_princess.sh"),
-    WK_LEAF('k', "kingdom-and-castle",
-            "st -e /sdc/ROMs/linux/Kingdoms and Castles/kingdom-and-castle.sh"),
-    WK_LEAF('d', "DDLC", "/sdc/ROMs/linux/DDLC-1.1.1-pc/DDLC.sh"),
+            "st -e /sdc/ROMs/linux/sv/Stardrop/Stardrop/Stardrop.sh"),
     WK_LEAF('D', "DELTARUNE", "/sdc/ROMs/linux/DELTARUNE/DELTARUNE.sh"),
     WK_LEAF('b', "buckshot_roulette",
             "st -e /sdc/ROMs/linux/Buckshot Roulette/buckshot_roulette.sh"),
-    WK_LEAF('c', "chess-5D", "/sdc/ROMs/linux/chess-5D/chess-5D.sh"),
 };
 
 static WhichKey wk_games[] = {
@@ -127,7 +123,7 @@ static WhichKey wk_games[] = {
 };
 
 static WhichKey wk_apps[] = {
-    WK_LEAF('f', "firefox", "firefox"),
+    WK_LEAF('f', "Librewolf", "librewolf"),
     WK_LEAF('F', "files", "pcmanfm"),
     WK_LEAF('l', "logseq", "st -e /usr/local/bin/logseq.AppImage"),
 };
