@@ -125,7 +125,7 @@ static WhichKey wk_games[] = {
 static WhichKey wk_apps[] = {
     WK_LEAF('f', "Librewolf", "librewolf"),
     WK_LEAF('F', "files", "pcmanfm"),
-    WK_LEAF('l', "logseq", "st -e /usr/local/bin/logseq.AppImage"),
+    WK_LEAF('a', "appsmenu", "$HOME/.local/bin/menu/appsmenu"),
 };
 
 static WhichKey wk_open[] = {

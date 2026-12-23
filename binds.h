@@ -74,17 +74,19 @@ static const Key keys[] = {
     {MODKEY, XK_F3, switchns, {.i = 2}},
 
     /* ── apps ──────────────────────────────────────────────────────────── */
-    {MODKEY | ShiftMask, XK_f, spawn, SHCMD("firefox")},
+    {MODKEY | ShiftMask, XK_f, spawn, SHCMD("librewolf")},
 
     /* ── dmenu scripts ──────────────────────────────────────────────────── */
-    {Mod1Mask, XK_space, spawn, {.v = dmenucmd}},
+    {Mod1Mask, XK_Super_L, spawn, {.v = dmenucmd}},
+    {Mod1Mask, XK_space, spawn, SHCMD("$HOME/.local/bin/menu/appsmenu")},
     {Mod1Mask, XK_b, spawn, SHCMD("$HOME/.local/bin/menu/surfmenu")},
     {Mod1Mask, XK_f, spawn, SHCMD("st -e lf")},
     {Mod1Mask, XK_m, spawn, SHCMD("$HOME/.local/bin/menu/music/musicmenu")},
     {Mod1Mask, XK_p, spawn, SHCMD("$HOME/.local/bin/menu/pomodmenu")},
     {Mod1Mask, XK_Escape, spawn, SHCMD("$HOME/.local/bin/menu/powermenu")},
     {Mod1Mask, XK_F10, spawn, SHCMD("$HOME/.local/bin/menu/connectmenu")},
-    {Mod1Mask, XK_Super_L, spawn, SHCMD("$HOME/.local/bin/menu/allmenu")},
+    //    {Mod1Mask, XK_Super_L, spawn,
+    //    SHCMD("$HOME/.local/bin/menu/appsmenu")},
     {Mod1Mask, XK_F12, spawn,
      SHCMD("$HOME/.local/bin/display-init && $HOME/.local/bin/toggle-display")},
 
