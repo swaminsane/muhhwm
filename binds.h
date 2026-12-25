@@ -78,7 +78,9 @@ static const Key keys[] = {
 
     /* ── dmenu scripts ──────────────────────────────────────────────────── */
     {Mod1Mask, XK_Super_L, spawn, {.v = dmenucmd}},
-    {Mod1Mask, XK_space, spawn, SHCMD("$HOME/.local/bin/menu/appsmenu")},
+    //    {Mod1Mask, XK_space, spawn, SHCMD("$HOME/.local/bin/menu/appsmenu")},
+    {Mod1Mask, XK_space, spawn,
+     SHCMD("bash \"$HOME/.local/bin/menu/appsmenu\"")},
     {Mod1Mask, XK_b, spawn, SHCMD("$HOME/.local/bin/menu/surfmenu")},
     {Mod1Mask, XK_f, spawn, SHCMD("st -e lf")},
     {Mod1Mask, XK_m, spawn, SHCMD("$HOME/.local/bin/menu/music/musicmenu")},
